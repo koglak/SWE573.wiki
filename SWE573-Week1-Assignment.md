@@ -119,6 +119,59 @@ Types of API testing:
 
 ## 2.4. Performing API Test for Wikidata
 
+[Wikidata Query Service](https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial) is a tool to provide information about Wikidata's content. **SPARQL** is a language of quaries for databases. Using this language, you can ask many questions to database as query via Wikidata Query Service and service brings the results[<sup>[12]</sup>](#12).
+
+A basic query, which is shared Wikidata:
+
+ ```
+SELECT ?a ?b ?c
+WHERE
+{
+  x y ?a.
+  m n ?b.
+  ?b f ?c.
+}
+```
+
+As an example which is given in Wikidata:
+
+ ```
+SELECT ?child
+WHERE
+{
+  #  child "has parent" Bach
+  ?child parent Bach.
+  # (note: everything after a ‘#’ is a comment and ignored by WDQS.)
+}
+ ```
+
+On Wikidata, items and properties are not identified by human-readable names like “father” (property) or “Bach” (item).  For simple WDQS triples, items should be prefixed with wd:, and properties with wdt:. To identify item or property, Q-number of them has been used.
+As another example:
+
+ ```
+SELECT ?child
+WHERE
+{
+# ?child  father   Bach
+  ?child wdt:P22 wd:Q1339.
+}
+ ```
+
+I wanted to filter ancient cities in Turkey where on İpekyolu. As a result of my query, 3 cities have been listed.
+
+```
+SELECT ?city
+WHERE
+{
+  #ancient city as archeological sit
+  ?city wdt:P31 wd:Q839954.
+  #located in Turkey
+  ?city wdt:P17 wd:Q43.
+  #administrative territorial entity is İpekyolu
+  ?city wdt:P131 wd:Q16848468 .
+}
+ ```
+
 ## REFERENCES
 
 <a name="1"> [1] </a> [Git Tutorial](https://www.atlassian.com/git/tutorials/what-is-git#security)
@@ -142,3 +195,5 @@ Types of API testing:
 <a name="10"> [10] </a> [API Testing 101: Learn The Basics](https://www.soapui.org/learn/functional-testing/api-testing-101/)
 
 <a name="11"> [11] </a> [Wikidata Introduction](https://www.wikidata.org/wiki/Wikidata:Introduction)
+
+<a name="12"> [12] </a> [Wikidata:SPARQL tutorial](https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial)
