@@ -11,7 +11,9 @@ I will share my whole researches and constant improvements here. You can find my
 ### Contact
 
 📫 *Personal e-mail:* koglakk@gmail.com
+
 📧 *BOUN e-mail:* kardelen.oglakcioglu@boun.edu.tr
+
 🔗 *Linkedin:* [Kardelen Oğlakcıoğlu Özen](https://www.linkedin.com/in/kardelen-oglakci/) 
 
 ## CONTENT
