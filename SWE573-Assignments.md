@@ -33,7 +33,7 @@ The assignment has been shared on moodle.
 
 * I started to learn *git version control system*. I watched youtube videos and read couple of articles about it. Although I heard it before, I did not have experience to use it. Therefore, I did exhaustive search about commands. **Required effort: 3 hours**
 
-* I started to learn *API* and *Wikidata*. After I did literature search about *API* and *API test*, I summarized what I learnt in my wikipage. Later on, I read an article about [Wikidata Query Service](https://query.wikidata.org/) and query language. It was quite easy for me to understand basic queries, however, I need to spend more time to understand complex queries. **Required time: 3 hours**
+* I started to learn *API* and *Wikidata*. After I did literature search about *API* and *API test*, I summarized what I learnt in my wikipage. Later on, I read an article about [Wikidata Query Service](https://query.wikidata.org/) and query language. It was quite easy for me to understand basic queries, however, I need to spend more time to understand complex queries. **Required effort: 3 hours**
 
 
 ### Bibliography
