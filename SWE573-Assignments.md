@@ -1,10 +1,12 @@
-### Week 1 Assignment
+## Week 1 Assignment
 
 The assignment has been shared on moodle.
 
 <em> Due Date: 08.03.2022 </em>
 
 ***Please check my <a href="https://github.com/koglak/SWE573/wiki/SWE573-Week1-Assignment"> Week1 Wiki Page </a> to view my first week studies.***
+
+### Week 1 Tasks
 
 ```
 
@@ -22,3 +24,23 @@ The assignment has been shared on moodle.
    - Document what you have learned by creating a research section of your GitHub repository. Use Wiki Markdown language and use your own words!
 
 ```
+
+### Week1 Effort
+
+* Although I had github account, "issue", "labels", "wiki" were quite new to me. I had experience with *html tags*, therefore, "markdown language" was easy to use for me. First of all, I learnt how to write a good README.md file. I am going to give more importance to my README.md file while I am developing project. Later on, I created milestone, project, issues, tasks in issues. After I finished each task, I signed them as completed.  **Required effort: 2 hours**
+
+* I started to create my Wiki Page. First of all I created home page, later on, I learnt to use sidebars, footbars and so on. Learning these features and gaining more experience on markdown language were my second step. **Required effort: 1 hour**
+
+* I started to learn git version control system. I watched youtube videos and read couple of articles about it. Although I heard it before, I did not have experience to use it. Therefore, I did exhaustive search about commands. **Required effort: 3 hours**
+
+* I started to learn API and wikidata. After I did literature search about API and API test, I summarized what I learnt in my wikipage. Later on, I read an article about Wikidata Query Service and query language. It was quite easy for me to understand basic queries, however, I need to spend more time to make complex queries. **Required time: 3 hours**
+
+
+### Bibliography
+-----
+
+* [How to Write a Good README File for Your GitHub Project](https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/)
+* [Wiki Markdown Guide](https://daringfireball.net/projects/markdown/syntax#em)
+ 
+
+![image](https://cdn.quotesgram.com/img/35/5/1422804884-untitled6.jpg)
