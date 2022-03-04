@@ -1,5 +1,5 @@
 
-# 1. GIT VERSION CONTROL SYSTEM
+# 1. Git Version Control System
 
 ## 1.1. What is Git?
 
@@ -89,11 +89,35 @@ The <em>git config</em> command sets configuration values for your Git installat
 | Temporary Commits | `git stash drop` | discard the changes from top of stash stack |
 
 
-# PERFORMING API TEST
+# 2. Performing API Test
 
-## What is API
+## 2.1. What is API?
 
-API is a bridge between database and user interface. Testing API is quite important during product development phase. API testing is a step to understand quality of software product.
+**API(Application Programming Interface)** is a bridge between database and user interface. When an application has been used on mobile phone, the application has been connected to internet, therefore, it can send data to server. When server received data, it firstly interprets data, secondly takes required action and finally response to mobile phone. The application interprets the response and presents to user. These steps are happened through API. In summary, it is a connection between softwares.
+
+*As a real life example*, when user tries to book a flight online by using Kayak, skyscanner and so on, API takes the requests, interacts with travel service to take required information from airline's database. When it received information, API shares the response with user.
+
+**API provides security** for users, because it shared small package of data. Consequently, it became valuable for many business and major companies like Google, eBay, Amazon use it[<sup>[9]</sup>](#9).
+
+## 2.2. What is API Testing?
+
+API testing is kind of software testing which validates API. Main purpose of API testing is controlling the functionality, reliability, security and performance of programming interfaces. Moreover, it is intended to reveal bugs. Testing API is quite important during product development phase. API testing is a step to understand quality of software product[<sup>[10]</sup>](#10).
+
+Types of API testing:
+
+* Functionality
+* Reliability
+* Load
+* Security
+* Creativity
+* Proficency
+* Negativity
+
+## 2.3. What is Wikidata?
+
+**Wikidata** is a free and open database. It collects structured data and provides them to Wikipedia, Wikimedia Commons and the other wikies. You can modify, copy, distribute and perform data without permission. It is collaboratively maintained, in other words, Wikidata editors decides the rules of content creation and management. Moreover, it is multilingual, entered data in any language is directly available in all other languages[<sup>[11]</sup>](#11).
+
+## 2.4. Performing API Test for Wikidata
 
 ## REFERENCES
 
@@ -112,3 +136,9 @@ API is a bridge between database and user interface. Testing API is quite import
 <a name="7"> [7] </a> [Stage & Commit](https://www.nobledesktop.com/learn/git/stage-commit-files)
 
 <a name="8"> [8] </a> [Branch & Merge](https://www.atlassian.com/git/tutorials/using-branches/git-merge)
+
+<a name="9"> [9] </a> [What is an API?](https://www.mulesoft.com/resources/api/what-is-an-api)
+
+<a name="10"> [10] </a> [API Testing 101: Learn The Basics](https://www.soapui.org/learn/functional-testing/api-testing-101/)
+
+<a name="11"> [11] </a> [Wikidata Introduction](https://www.wikidata.org/wiki/Wikidata:Introduction)
