@@ -27,13 +27,13 @@ The assignment has been shared on moodle.
 
 ### Week1 Effort
 
-* Although I had github account, "issue", "labels", "wiki" were quite new to me. I had experience with *html tags*, therefore, "markdown language" was easy to use for me. First of all, I learnt how to write a good README.md file. I am going to give more importance to my README.md file while I am developing project. Later on, I created milestone, project, issues, tasks in issues. After I finished each task, I signed them as completed.  **Required effort: 2 hours**
+* Although I had github account, *"issue", "labels"* and *"wiki"* were quite new to me. I had experience with *html tags*, therefore, *"markdown language"* was easy to use for me. First of all, I learnt how to write a good *README.md* file. I am going to give more importance to my *README.md* file while I am developing project. Later on, I created *milestone, project, issues* and *tasks in issues*. After I finished each task, I signed them as completed.  **Required effort: 2 hours**
 
-* I started to create my Wiki Page. First of all I created home page, later on, I learnt to use sidebars, footbars and so on. Learning these features and gaining more experience on markdown language were my second step. **Required effort: 1 hour**
+* I started to create my *Wiki Page*. First of all I created home page, later on, I learnt to use sidebars, footbars and so on. Learning these features and gaining more experience on *markdown language* were my second step. **Required effort: 1 hour**
 
-* I started to learn git version control system. I watched youtube videos and read couple of articles about it. Although I heard it before, I did not have experience to use it. Therefore, I did exhaustive search about commands. **Required effort: 3 hours**
+* I started to learn *git version control system*. I watched youtube videos and read couple of articles about it. Although I heard it before, I did not have experience to use it. Therefore, I did exhaustive search about commands. **Required effort: 3 hours**
 
-* I started to learn API and wikidata. After I did literature search about API and API test, I summarized what I learnt in my wikipage. Later on, I read an article about Wikidata Query Service and query language. It was quite easy for me to understand basic queries, however, I need to spend more time to make complex queries. **Required time: 3 hours**
+* I started to learn *API* and *Wikidata*. After I did literature search about *API* and *API test*, I summarized what I learnt in my wikipage. Later on, I read an article about [Wikidata Query Service](https://query.wikidata.org/) and query language. It was quite easy for me to understand basic queries, however, I need to spend more time to understand complex queries. **Required time: 3 hours**
 
 
 ### Bibliography
