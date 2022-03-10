@@ -8,7 +8,7 @@
 
 * [Week 2 Assignment & Effort](https://github.com/koglak/SWE573/wiki/Week-2-Assignment-&-Effort)
 
-## ✏️ Useful Informations
+## ✏️ Useful Information
 
 * [Git Version Control System](https://github.com/koglak/SWE573/wiki/Git-Version-Control-System)
 
@@ -17,5 +17,7 @@
 * [Basic CMD Commands (Windows)](https://github.com/koglak/SWE573/wiki/Basic-CMD-Commands-(Windows))
 
 
+## 🌏 Build Website
 
+* [Django Project](https://github.com/koglak/SWE573/wiki/Django-Project)
 
