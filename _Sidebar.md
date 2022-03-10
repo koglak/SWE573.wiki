@@ -8,7 +8,7 @@
 
 * [Week 2 Assignment & Effort](https://github.com/koglak/SWE573/wiki/Week-2-Assignment-&-Effort)
 
-## ✏️ Literature Searches
+## ✏️ Useful Informations
 
 * [Git Version Control System](https://github.com/koglak/SWE573/wiki/Git-Version-Control-System)
 
