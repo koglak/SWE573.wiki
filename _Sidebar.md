@@ -14,6 +14,8 @@
 
 * [API Testing](https://github.com/koglak/SWE573/wiki/API-Testing)
 
+* [Basic CMD Commands (Windows)](https://github.com/koglak/SWE573/wiki/Basic-CMD-Commands-(Windows))
+
 
 
 
