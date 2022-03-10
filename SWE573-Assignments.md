@@ -4,7 +4,11 @@ The assignment has been shared on moodle.
 
 <em> Due Date: 08.03.2022 </em>
 
-***Please check my <a href="https://github.com/koglak/SWE573/wiki/SWE573-Week1-Assignment"> Week1 Wiki Page </a> to view my first week studies.***
+***Please check:***
+
+* [Git Version Control System](https://github.com/koglak/SWE573/wiki/Git-Version-Control-System)
+
+* [API Testing](https://github.com/koglak/SWE573/wiki/API-Testing)
 
 ### Week 1 Tasks
 
@@ -34,6 +38,53 @@ The assignment has been shared on moodle.
 * I started to learn *git version control system*. I watched youtube videos and read couple of articles about it. Although I heard it before, I did not have experience to use it. Therefore, I did exhaustive search about commands. **Required effort: 3 hours**
 
 * I started to learn *API* and *Wikidata*. After I did literature search about *API* and *API test*, I summarized what I learnt in my wikipage. Later on, I read an article about [Wikidata Query Service](https://query.wikidata.org/) and query language. It was quite easy for me to understand basic queries, however, I need to spend more time to understand complex queries. **Required effort: 3 hours**
+
+
+
+## Week 2 Assignment
+
+The assignment has been shared on moodle.
+
+<em> Due Date: 15.03.2022 </em>
+
+***Please check:***
+
+
+
+
+### Week 2 Tasks
+
+```
+Create a basic Web Application by following a tutorial or if you already know it you can create as you know.
+
+While developing it you must use the version management and issue system.
+
+
+Use MySQL or PostgreSQL as a database (NOT sqlite)
+
+**Django**
+
+* A very easy to follow tutorial is: https://tutorial.djangogirls.org/en/
+
+* A more comprehensive one is: https://docs.djangoproject.com/en/4.0/
+
+You are expected to demo this in class next week.
+
+In your submission, include the following:
+
+* URI of your code
+
+* URIs of the most significant 5 issues
+
+* Screenshot of the application after you have created some content.
+
+* In class next week you must have access to the functioning application!
+
+```
+
+### Week2 Effort
+
+
 
 
 ### Bibliography
