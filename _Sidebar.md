@@ -4,7 +4,9 @@
 
 ## 📄 Assignment Content
 
-[Weekly Assignments](https://github.com/koglak/SWE573/wiki/SWE573-Assignments)
+* [Week 1 Assignment & Effort](https://github.com/koglak/SWE573/wiki/Week-1-Assignment-&-Effort)
+
+* [Week 2 Assignment & Effort](https://github.com/koglak/SWE573/wiki/Week-2-Assignment-&-Effort)
 
 ## ✏️ Literature Searches
 
