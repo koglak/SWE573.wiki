@@ -87,6 +87,32 @@ The <em>git config</em> command sets configuration values for your Git installat
 | Temporary Commits | `git stash pop` | write working from top of stash stack |
 | Temporary Commits | `git stash drop` | discard the changes from top of stash stack |
 
+
+## OTHER COMMANDS
+
+The git remote command lets you create, view, and delete connections to other repositories. List the remote connections you have to other repositories.
+
+
+    `git remote`
+
+Create a new connection to a remote repository.
+
+    `git remote add <name> <url>`
+
+Remove the connection to the remote repository called ＜name＞.
+
+    `git remote rm <name>`
+
+Rename a remote connection from ＜old-name＞ to ＜new-name＞.
+
+    `git remote rename <old-name> <new-name>`
+
+The git push command is used to write to a remote repository.
+
+    `git push <remote-name> <branch-name>`
+
+
+
 ## REFERENCES
 
 <a name="1"> [1] </a> [Git Tutorial](https://www.atlassian.com/git/tutorials/what-is-git#security)
