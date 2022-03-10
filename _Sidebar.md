@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/koglak/SWE573/wiki)
 
-## 🧻 Assignment Content
+## 📄 Assignment Content
 
 [Weekly Assignments](https://github.com/koglak/SWE573/wiki/SWE573-Assignments)
 
