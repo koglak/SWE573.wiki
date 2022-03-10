@@ -1,6 +1,6 @@
 
 | **Command** | **Description** | **Example** |
-| --- | --- |
+| --- | --- | --- |
 | `exit` | Close the window | exit |
 | `cd` | Change directory | cd C:\Users\kogla |
 | `dir` | List dicroctaries/files | dir |
