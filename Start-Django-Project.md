@@ -86,6 +86,16 @@ Write below line in your cmd and install Django!
 
 Copy the localhost address and paste to your web browser!
 
+## 10) How to stop web service?
+
+If you click Ctrl+C in your terminal, you can stop service.
+
+## 11) How to deactivate virtual environment? 
+
+Write below comment to your terminal!
+
+     deactivate 
+
 # Push the project to Github
 
 Create new Git Repository! Check for more information: [Git Version Control System](https://github.com/koglak/SWE573/wiki/Git-Version-Control-System)
