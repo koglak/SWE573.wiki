@@ -81,6 +81,8 @@ Copy the route and paste it to web browser as below.
 
     http://127.0.0.1:8000/admin/
 
+![image](https://user-images.githubusercontent.com/24697147/157887137-1e6bd3f4-35e9-42ca-a961-6b3ef107e289.png)
+
 ## 11) Create new Posts!
 
 
