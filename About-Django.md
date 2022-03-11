@@ -1,3 +1,9 @@
+## Django Admin
+
+Django has automatic admin interface. It reads the data from models and provide an interface accordingly to manage content of website. However, it is not possible to build entire website by using admin page.
+
+## Django Models
+
 **Defination 1:**
 
 Django web applications access and manage data through Python objects referred to as models. [For More Information!](https://docs.djangoproject.com/en/4.0/topics/db/models/)
