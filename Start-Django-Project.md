@@ -37,7 +37,9 @@ Go to new directory!
 
 ## 2) Establish Virtual Environment
 
-Crete your virtual environment inside your project directory!
+Crete your venv inside your project directory!
+
+venv (for Python 3) and virtualenv (for Python 2) allow you to manage separate package installations for different projects. They essentially allow you to create a “virtual” isolated Python installation and install packages into that virtual installation.
 
     python -m venv myvenv
 
