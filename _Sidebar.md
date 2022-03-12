@@ -19,6 +19,8 @@
 
 * [4. Deployment](https://github.com/koglak/SWE573/wiki/Deployment-&-URL)
 
+* [5. Template & Model ](https://github.com/koglak/SWE573/wiki/Create-Template-and-Connect-to-Model)
+
 
 
 ## ✏️ Useful Information
