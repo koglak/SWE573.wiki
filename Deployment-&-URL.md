@@ -4,7 +4,7 @@ We will use [PythonAnywhere](https://www.pythonanywhere.com/) as a server provid
 
 Develop Website on Your Local Computer > Create a Copy on **Github** > Get Copy of Code from **Github** to **PythonAnywhere**.
 
-## .gitignore Usage
+## 1) .gitignore
 
 There are some file that we don't prefer to commit. When we use `git add .`, we actually put all files to stage. Therefore, if we use **.gitignore**, we don't commit defined files anymore. Create a **.gitignore** file under your project and copy below codes.
 
@@ -52,7 +52,7 @@ After saved the file we should commit our project by using git.
     git push -u origin main
 
 
-## PythonAnywhere
+## 2) PythonAnywhere
 
 Click bash console. It is kind of cmd.
 
@@ -60,11 +60,11 @@ Click bash console. It is kind of cmd.
 
 Later we should pull down project from Github to PythonAnywhere. Write below code to Bash console.
 
-   pip3.8 install --user pythonanywhere
+    pip3.8 install --user pythonanywhere
 
 Configure Github app by below code.
 
-   pa_autoconfigure_django.py --python=3.8 https://github.com/koglak/SWE573.git
+    pa_autoconfigure_django.py --python=3.8 https://github.com/koglak/SWE573.git
 
 It downloads code from Github, create virualenv on PythonAnywhere, update settings file by adding deployment settings, setting up database and configure the PythonAnywhere to serve new app via its API. All these staps are automated.
 
@@ -72,7 +72,7 @@ The database on PythonAnywhere is separate from database on local computer. Ther
 
 It would be better to use same account with local computer.
 
-    python manage.py createsuperuser
+     python manage.py createsuperuser
 
 ![image](https://user-images.githubusercontent.com/24697147/158009357-956f76ea-8749-47dc-932d-2d3629d20882.png)
 
@@ -86,9 +86,9 @@ This is my new web on internet: [Check My New Website!](http://koglak.pythonanyw
 
 If we go admin page and login with our account, we will see that we can still add posts, however, the post where we created on our local computer is not visible here! Because those are separate databases.
 
-    https://koglak.pythonanywhere.com/admin
+     https://koglak.pythonanywhere.com/admin
 
-## Django URLs
+## 3) Django URLs
 
 
 Go to mysite/url.py and edit the code as below. Main url will be the home page and show the posts. 
