@@ -87,3 +87,27 @@ This is my new web on internet: [Check My New Website!](http://koglak.pythonanyw
 If we go admin page and login with our account, we will see that we can still add posts, however, the post where we created on our local computer is not visible here! Because those are separate databases.
 
     https://koglak.pythonanywhere.com/admin
+
+## Django URLs
+
+
+Go to mysite/url.py and edit the code as below. Main url will be the home page and show the posts. 
+
+    from django.contrib import admin
+    from django.urls import path, include
+
+    urlpatterns = [
+        path('admin/', admin.site.urls),
+        path('', include('blog.urls')),
+    ]
+
+Create a urls.py file under blog directory. First we import "path" and "views". Secondly, we add post_list view is selected as main page and URL named as post_list. **It is important to define name for each URL in the project.**
+
+It is important to name each 
+
+     from django.urls import path
+     from . import views
+
+     urlpatterns = [
+         path('', views.post_list, name='post_list'),
+     ]
