@@ -74,6 +74,18 @@ Now model and template is connected. We can show model in our template by editin
              <h2><a href="">{{ post.title }}</a></h2>
              <p>{{ post.text|linebreaksbr }}</p>
          </article>
+     {% endfor %}
 
+## 9) Run it on server!
 
-{% endfor %}
+     python manage.py runserver
+
+## 10) Save it to github!
+
+     git status
+
+     git add .
+
+     git commit -m "template and model are connected"
+
+     git push
