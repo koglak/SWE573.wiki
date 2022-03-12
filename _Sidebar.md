@@ -8,16 +8,30 @@
 
 * [Week 2 Assignment & Effort](https://github.com/koglak/SWE573/wiki/Week-2-Assignment-&-Effort)
 
+
+## 🌏 Build Website
+
+* [1. Start Project](https://github.com/koglak/SWE573/wiki/Start-Django-Project)
+
+* [2. Save to Github](https://github.com/koglak/SWE573/wiki/Save-Your-Project-to-Github)
+
+* [3. Admin Page Modification](https://github.com/koglak/SWE573/wiki/Modify-Admin-Page)
+
+* [4. Deployment](https://github.com/koglak/SWE573/wiki/Deployment-&-URL)
+
+
+
 ## ✏️ Useful Information
 
 * [Git Version Control System](https://github.com/koglak/SWE573/wiki/Git-Version-Control-System)
 
 * [API Testing](https://github.com/koglak/SWE573/wiki/API-Testing)
 
+* [About Django](https://github.com/koglak/SWE573/wiki/About-Django)
+
+## 🎓 Cheat Sheets
+
 * [Basic CMD Commands (Windows)](https://github.com/koglak/SWE573/wiki/Basic-CMD-Commands-(Windows))
 
-
-## 🌏 Build Website
-
-* [Django Project](https://github.com/koglak/SWE573/wiki/Django-Project)
+* [HTML & CSS ](https://github.com/koglak/SWE573/wiki/HTML-Cheat-Sheet)
 
