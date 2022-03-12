@@ -21,7 +21,7 @@
 
 * [5. Template & Model ](https://github.com/koglak/SWE573/wiki/Create-Template-and-Connect-to-Model)
 
-
+* [6. Migrate DB To MySQL](https://github.com/koglak/SWE573/wiki/Migrating-Database-From-SQLite-to-MySQL)
 
 ## ✏️ Useful Information
 
