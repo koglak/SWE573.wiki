@@ -54,3 +54,5 @@ Note if you receive error:  No module named 'pymysql' then try below code.
 ## 7) Run web on server
 
      python manage.py runserver
+
+![image](https://user-images.githubusercontent.com/24697147/158037338-a4d9e215-cca7-409d-9517-3e2fdae0ba8e.png)
