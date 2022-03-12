@@ -1,5 +1,5 @@
 
-## TAGS
+## HTML TAGS
 
 | Tag | Content |
 | --- | --- |
@@ -39,6 +39,25 @@
 | `<figure></figure>` | Put img tag|
 | `<figcaption></figcAption>` | Describe media |
 | `<embed></embed>` | Media content into a page - audio, video, gif|
+
+
+## CSS PROPERTIES
+
+|Code| Meaning|
+|---|---|
+| color:blue| Sets the text color|
+| color: rgba(255, 99, 71, 0)| Sets the text color|
+| color: #ff6347| Sets the text color|
+| background-color: red| Sets the background color of an element|
+|opacity:0.3| Sets the opacity of color |
+|background-image: url("paper.gif")| Sets the background image for an element|
+|background-repeat: repeat-x| 	Sets how a background image will be repeated|
+|background-position: right top| Sets the starting position of a background image|
+|background-attachment: fixed|he background image should scroll or be fixed |
+|background: #ffffff url("img_tree.png") no-repeat right top| all settings|
+
+There are many others: [CSS Properties](https://www.tutorialrepublic.com/css-reference/css3-properties.php)
+
 
 
 
