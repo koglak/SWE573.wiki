@@ -111,3 +111,10 @@ It is important to name each
      urlpatterns = [
          path('', views.post_list, name='post_list'),
      ]
+
+Go to your blog/views.py page and edit as below.
+
+    from django.shortcuts import render
+
+    def post_list(request):
+        return render(request, 'blog/post_list.html', {})
