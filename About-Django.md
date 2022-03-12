@@ -33,6 +33,6 @@ A view function, or “view” for short, is simply a Python function that takes
 
 Run Django's interactive console in terminal:
 
-   python manage.py shell
+     python manage.py shell
 
 
