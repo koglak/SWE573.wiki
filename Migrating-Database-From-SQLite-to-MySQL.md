@@ -33,6 +33,9 @@ Note if you receive error:  No module named 'pymysql' then try below code.
 
      python -m pip install PyMySQL
 
+     pip install mysqlclient
+
+
 ## 4) Open your shell
 
     python manage.py shell
