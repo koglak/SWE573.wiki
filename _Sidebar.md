@@ -23,6 +23,8 @@
 
 * [6. Migrate DB To MySQL](https://github.com/koglak/SWE573/wiki/Migrating-Database-From-SQLite-to-MySQL)
 
+* [7. Migrate DB To MySQL (Pythonanywhere)](https://github.com/koglak/SWE573/wiki/Migrate-DB-To-MySQL-(Pythonanywhere))
+
 ## ✏️ Useful Information
 
 * [Git Version Control System](https://github.com/koglak/SWE573/wiki/Git-Version-Control-System)
