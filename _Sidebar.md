@@ -1,7 +1,3 @@
-## 🏠 Content
-
-* [Home](https://github.com/koglak/SWE573/wiki)
-
 ## 📄 Assignment Content
 
 * [Week 1 Assignment & Effort](https://github.com/koglak/SWE573/wiki/Week-1-Assignment-&-Effort)
