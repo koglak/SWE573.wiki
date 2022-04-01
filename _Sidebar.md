@@ -5,9 +5,13 @@
 * [Week 2 Assignment & Effort](https://github.com/koglak/SWE573/wiki/Week-2-Assignment-&-Effort)
 
 
-## 🌏 Build Website
+## 🌏 Project Documents
 
-* [Djangogirls Tutorial](https://github.com/koglak/SWE573/wiki/Djangogirls-Tutorial)
+* [Requirements](https://github.com/koglak/SWE573/wiki/Project-Requirements)
+
+* [UML Diagrams]
+
+* [Mock-up Screens]
 
 
 ## ✏️ Useful Information
@@ -24,3 +28,4 @@
 
 * [HTML & CSS ](https://github.com/koglak/SWE573/wiki/HTML-Cheat-Sheet)
 
+* [Djangogirls Tutorial](https://github.com/koglak/SWE573/wiki/Djangogirls-Tutorial)
