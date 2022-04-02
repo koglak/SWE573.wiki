@@ -13,7 +13,7 @@
 
 * [Diagrams](https://github.com/koglak/SWE573/wiki/Diagrams)
 
-* [Mock-up Screens]
+* [Mock-up Screens](https://github.com/koglak/SWE573/wiki/Mock-Up-Screens)
 
 
 ## ✏️ Useful Information
