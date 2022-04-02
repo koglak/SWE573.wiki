@@ -9,6 +9,8 @@
 
 * [Requirements](https://github.com/koglak/SWE573/wiki/Project-Requirements)
 
+* [User Scenario](https://github.com/koglak/SWE573/wiki/User-Scenario)
+
 * [UML Diagrams]
 
 * [Mock-up Screens]
