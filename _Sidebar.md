@@ -11,7 +11,7 @@
 
 * [User Scenario](https://github.com/koglak/SWE573/wiki/User-Scenario)
 
-* [UML Diagrams]
+* [Diagrams](https://github.com/koglak/SWE573/wiki/Diagrams)
 
 * [Mock-up Screens]
 
