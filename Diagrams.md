@@ -13,8 +13,8 @@
 
 **Sequence Diagram for Lecture Creation**
 
-![image](https://user-images.githubusercontent.com/24697147/161402182-2e2391ae-c4e4-48b4-9662-8766cb61f808.png)
+![image](https://user-images.githubusercontent.com/24697147/162060348-8f87c8c8-f43f-4edd-932d-3d9360a951cb.png)
 
 **UML Diagram for Database**
 
-![image](https://user-images.githubusercontent.com/24697147/161402198-d388427f-d68d-4456-b520-6e8b4dd68fcc.png)
+![image](https://user-images.githubusercontent.com/24697147/162060446-6d0b34e5-867f-4d91-a969-e59b17801dc9.png)
