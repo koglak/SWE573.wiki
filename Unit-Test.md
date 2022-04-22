@@ -80,3 +80,21 @@
 ![image](https://user-images.githubusercontent.com/24697147/164732757-fa29431b-042c-4c97-9af4-c3ab616ce7ed.png)
 
 * In user_profile view, Profile model is used. Profile model has user and bio attributes. Test user and new Profile object are created in setup. The test Profile object is used to test user_profile view.
+
+## Coverage
+
+* It is difficult to test each item in big projects. You can get a report how many item you have covered with tests by using below method.
+
+* First install coverage.
+
+      pip install coverage
+
+* This will generate a file that coverage.py uses for creating a report.
+
+      coverage run manage.py test
+
+* Get your report:
+
+      coverage report
+
+![image](https://user-images.githubusercontent.com/24697147/164781228-51d3e0c2-cf90-432a-ad8c-79d3776c60a3.png)
