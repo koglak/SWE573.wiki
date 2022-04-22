@@ -24,6 +24,8 @@
 
 * [About Django](https://github.com/koglak/SWE573/wiki/About-Django)
 
+* [Unit Test](https://github.com/koglak/SWE573/wiki/Unit-Test)
+
 ## 🎓 Cheat Sheets
 
 * [Basic CMD Commands (Windows)](https://github.com/koglak/SWE573/wiki/Basic-CMD-Commands-(Windows))
