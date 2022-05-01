@@ -36,3 +36,27 @@ Control your containers
 Control whether container is running properly or not. localhost:8000 go your local host and check if a page exists.
 
 
+## Docker Compose Commands
+
+This command builds images in the docker-compose.yml file. The job of the build command is to get the images ready to create containers, so if a service is using the prebuilt image, it will skip this service.
+
+       docker-compose build
+
+This command will list the images you’ve built using the current docker-compose file.
+
+       docker-compose image
+
+This is similar to the docker run command. It will create containers from images built for the services mentioned in the compose file. web is the name of service.
+
+       docker-compose run web django-admin startproject composeexample .
+
+This command does the work of the docker-compose build and docker-compose run commands. It builds the images if they are not located locally and starts the containers. If images are already built, it will fork the container directly.
+
+       docker-compose up
+
+ This command list all the containers in the current docker-compose file. They can then either be running or stopped.
+
+       docker container ps
+
+Read More: [Docker Codes](https://www.educative.io/blog/docker-compose-tutorial)
+
