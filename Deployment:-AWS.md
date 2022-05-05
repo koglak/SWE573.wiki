@@ -51,7 +51,7 @@ Create your repository:
 
 ![image](https://user-images.githubusercontent.com/24697147/166921278-11965b39-deef-4870-8d15-5ad64bcb62f5.png)
 
-**Push your Image:**
+**9. Push your Image:**
 
 
      docker tag project_web:latest 575017793408.dkr.ecr.us-east-1.amazonaws.com/swe573:latest
@@ -63,3 +63,19 @@ Create your repository:
 Get your docker image name:
 
 ![image](https://user-images.githubusercontent.com/24697147/166923200-2bf01ac5-baee-46f6-834c-8bb4d5c278c6.png)
+
+**10. Check your AWS repo:** When you refresh repository page and clicked repository, you should be able to see latest image in it.
+
+![image](https://user-images.githubusercontent.com/24697147/166927224-d5d39949-154c-4177-acfb-726ff6b8baf8.png)
+
+**11. Go to elastic container service (ECS) and create cluster:**
+
+![image](https://user-images.githubusercontent.com/24697147/166927727-6a99b8e6-4a80-4302-9489-5eabef9c8187.png)
+
+**12. Create Cluster:**
+
+
+**13. Check your cluster:** Go to EC2 Service and click instances. 
+
+![image](https://user-images.githubusercontent.com/24697147/166935709-a46e90d8-f6e7-4f71-a275-5fa3e84d1592.png)
+
