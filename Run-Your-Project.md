@@ -14,6 +14,8 @@
 
         :wq
 
+(Note: delete content of docker-compose.yml => :das )
+
 5. Go to link > Linux > Install the binary manually Instructions: [Docker-Compose Install](https://docs.docker.com/compose/install/)
 
 6. Check your docker images
