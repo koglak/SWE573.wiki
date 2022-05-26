@@ -14,5 +14,5 @@
 
         :wq
 
-5. Follow below instructions: [Docker-Compose Install]( https://docs.docker.com/compose/install/)
+5. Follow Install Binary instructions: [Docker-Compose Install](https://docs.docker.com/compose/install/)
 
