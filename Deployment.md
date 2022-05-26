@@ -9,7 +9,7 @@
 
 **3. Click Load and upload your .pem file.**
 
-**4. Generate key with .ppk extension**
+**4. Save private key with .ppk extension**
 
 **5. Open PuTTY from start, it is installed app.**
 
