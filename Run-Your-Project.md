@@ -14,5 +14,14 @@
 
         :wq
 
-5. Follow Install Binary instructions: [Docker-Compose Install](https://docs.docker.com/compose/install/)
+5. Go to link > Linux > Install the binary manually Instructions: [Docker-Compose Install](https://docs.docker.com/compose/install/)
 
+6. Check your docker images
+
+        docker images
+
+![image](https://user-images.githubusercontent.com/24697147/170556842-0802fbc1-5167-42db-9198-40564c61320c.png)
+
+7. Run your docker
+
+       docker-compose up --detach
