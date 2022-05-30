@@ -1,5 +1,5 @@
-* [AWS Container & EC2 Instance Creation](https://github.com/koglak/SWE573/wiki/Deployment:-AWS-EC2)
+* [1. Step: Create AWS Container & EC2 Instance](https://github.com/koglak/SWE573/wiki/Deployment:-AWS-EC2)
 
-* [PuTTY Key Generator](https://github.com/koglak/SWE573/wiki/Deployment)
+* [2. Step: Connect Instance and Pull AWS Repo](https://github.com/koglak/SWE573/wiki/Deployment)
 
-* [Deployment](https://github.com/koglak/SWE573/wiki/Run-Your-Project)
+* [3. Step: Run Your Project](https://github.com/koglak/SWE573/wiki/Run-Your-Project)
