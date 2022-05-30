@@ -1,0 +1,14 @@
+| **No** | **Description & Link** |
+| --- | --- | 
+| 1 | [Mock Up Screens](https://github.com/koglak/SWE573/blob/main/deliverables/mockup_screens.pdf)|
+| 2 | [UML Diagrams](https://github.com/koglak/SWE573/blob/main/deliverables/uml_diagrams.pdf)|
+| 3 | [Weekly Plan](https://github.com/koglak/SWE573/blob/main/deliverables/weekly_plan.pdf)|
+| 4 | [Primary Requirements](https://github.com/koglak/SWE573/blob/main/deliverables/requirements.pdf)|
+| 5 | [Final Requirements](https://github.com/koglak/SWE573/blob/main/deliverables/final_requirements.pdf)|
+| 6 | [Milestone1 Report](https://github.com/koglak/SWE573/blob/main/deliverables/report.pdf)|
+| 7 | [Final Report](#)|
+| 8 | [Demo](#)|
+
+
+
+
