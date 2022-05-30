@@ -7,7 +7,7 @@
 
 ## 🌏 Project Documents
 
-* [Deliverables Table](https://github.com/koglak/SWE573/blob/main/deliverables/requirements.pdf)
+* [Deliverables Table](https://github.com/koglak/SWE573/wiki/Final-Deliverables-Table)
 
 * [Requirements](https://github.com/koglak/SWE573/wiki/Project-Requirements)
 
