@@ -7,6 +7,8 @@
 
 ## 🌏 Project Documents
 
+* [Deliverables Table](https://github.com/koglak/SWE573/blob/main/deliverables/requirements.pdf)
+
 * [Requirements](https://github.com/koglak/SWE573/wiki/Project-Requirements)
 
 * [User Scenario](https://github.com/koglak/SWE573/wiki/User-Scenario)
