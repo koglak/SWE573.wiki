@@ -7,6 +7,9 @@
 | 5 | [Final Requirements](https://github.com/koglak/SWE573/blob/main/deliverables/final_requirements.pdf)|
 | 6 | [Milestone1 Report](https://github.com/koglak/SWE573/blob/main/deliverables/report.pdf)|
 | 7 | [Final Report](https://github.com/koglak/SWE573/blob/main/deliverables/Swe573%202022%20Spring%20-%20Final%20Project%20-%20Kardelen%20O%C4%9Flakc%C4%B1o%C4%9Flu.pdf)|
+| 8 | [Release v0.9](https://github.com/koglak/SWE573/releases/tag/v0.9)|
+
+
 
 
 
